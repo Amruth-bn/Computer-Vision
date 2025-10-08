@@ -1,0 +1,131 @@
+2025-03-07 15:08:10,587   INFO  Loaded 60000 images for training
+2025-03-07 15:11:56,191   INFO  Loaded 60000 images for training
+2025-03-07 15:11:56,197   INFO  MNISTClassifier(
+  (net): Sequential(
+    (0): Linear(in_features=784, out_features=128, bias=True)
+    (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=10, bias=True)
+  )
+)
+2025-03-07 15:11:57,104   INFO  -------------------- Start Training --------------------
+2025-03-07 15:11:58,883   INFO  Loaded 60000 images for training
+2025-03-07 15:11:58,884   INFO  MNISTClassifier(
+  (net): Sequential(
+    (0): Linear(in_features=784, out_features=128, bias=True)
+    (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=10, bias=True)
+  )
+)
+2025-03-07 15:11:59,328   INFO  -------------------- Start Training --------------------
+2025-03-07 15:27:28,953   INFO  Loaded 60000 images for training
+2025-03-07 15:27:28,955   INFO  MNISTClassifier(
+  (net): Sequential(
+    (0): Linear(in_features=784, out_features=128, bias=True)
+    (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=10, bias=True)
+  )
+)
+2025-03-07 15:27:29,548   INFO  -------------------- Start Training --------------------
+2025-03-07 15:27:31,284   INFO  Loaded 60000 images for training
+2025-03-07 15:27:31,285   INFO  MNISTClassifier(
+  (net): Sequential(
+    (0): Linear(in_features=784, out_features=128, bias=True)
+    (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=10, bias=True)
+  )
+)
+2025-03-07 15:27:31,728   INFO  -------------------- Start Training --------------------
+2025-03-07 15:58:37,647   INFO  Loaded 60000 images for training
+2025-03-07 15:58:37,660   INFO  MNISTClassifier(
+  (net): Sequential(
+    (0): Linear(in_features=784, out_features=128, bias=True)
+    (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=10, bias=True)
+  )
+)
+2025-03-07 15:58:40,039   INFO  -------------------- Start Training --------------------
+2025-03-07 15:58:41,836   INFO  Loaded 60000 images for training
+2025-03-07 15:58:41,837   INFO  MNISTClassifier(
+  (net): Sequential(
+    (0): Linear(in_features=784, out_features=128, bias=True)
+    (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=10, bias=True)
+  )
+)
+2025-03-07 15:58:42,413   INFO  -------------------- Start Training --------------------
+2025-03-07 16:01:56,424   INFO  Loaded 60000 images for training
+2025-03-07 16:01:56,425   INFO  MNISTClassifier(
+  (net): Sequential(
+    (0): Linear(in_features=784, out_features=128, bias=True)
+    (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=10, bias=True)
+  )
+)
+2025-03-07 16:01:57,016   INFO  -------------------- Start Training --------------------
+2025-03-07 16:02:42,462   INFO  -------------------- Training Finished --------------------
+2025-03-07 16:02:42,462   INFO  -------------------- Start Evaluation --------------------
+2025-03-07 16:02:42,596   INFO  Loaded 10000 images for testing
+2025-03-07 16:02:42,596   INFO  Evaluating checkpoint: ./output/checkpoint_epoch_10.pth
+2025-03-07 16:34:59,101   INFO  Loaded 60000 images for training
+2025-03-07 16:34:59,102   INFO  MNISTClassifier(
+  (net): Sequential(
+    (0): Linear(in_features=784, out_features=128, bias=True)
+    (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=10, bias=True)
+  )
+)
+2025-03-07 16:34:59,819   INFO  -------------------- Start Training --------------------
+2025-03-07 16:35:45,059   INFO  -------------------- Training Finished --------------------
+2025-03-07 16:35:45,059   INFO  -------------------- Start Evaluation --------------------
+2025-03-07 16:35:45,184   INFO  Loaded 10000 images for testing
+2025-03-07 16:35:45,185   INFO  Evaluating checkpoint: ./output/checkpoint_epoch_10.pth
+2025-03-07 16:38:11,095   INFO  Loaded 60000 images for training
+2025-03-07 16:38:11,096   INFO  MNISTClassifier(
+  (net): Sequential(
+    (0): Linear(in_features=784, out_features=128, bias=True)
+    (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=10, bias=True)
+  )
+)
+2025-03-07 16:38:11,822   INFO  -------------------- Start Training --------------------
+2025-03-07 16:38:56,784   INFO  -------------------- Training Finished --------------------
+2025-03-07 16:38:56,784   INFO  -------------------- Start Evaluation --------------------
+2025-03-07 16:38:56,913   INFO  Loaded 10000 images for testing
+2025-03-07 16:38:56,913   INFO  Evaluating checkpoint: ./output/checkpoint_epoch_10.pth
+2025-03-17 08:35:00,355   INFO  Loaded 60000 images for training
+2025-03-17 08:35:00,359   INFO  MNISTClassifier(
+  (net): Sequential(
+    (0): Linear(in_features=784, out_features=128, bias=True)
+    (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=10, bias=True)
+  )
+)
+2025-03-17 08:35:01,188   INFO  -------------------- Start Training --------------------
+2025-03-17 08:35:43,309   INFO  -------------------- Training Finished --------------------
+2025-03-17 08:35:43,309   INFO  -------------------- Start Evaluation --------------------
+2025-03-17 08:35:43,430   INFO  Loaded 10000 images for testing
+2025-03-17 08:35:43,430   INFO  Evaluating checkpoint: ./output/checkpoint_epoch_10.pth
+2025-03-17 08:40:35,292   INFO  Loaded 60000 images for training
+2025-03-17 08:40:35,293   INFO  MNISTClassifier(
+  (net): Sequential(
+    (0): Linear(in_features=784, out_features=128, bias=True)
+    (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=10, bias=True)
+  )
+)
+2025-03-17 08:40:35,903   INFO  -------------------- Start Training --------------------
+2025-03-17 08:41:17,222   INFO  -------------------- Training Finished --------------------
+2025-03-17 08:41:17,223   INFO  -------------------- Start Evaluation --------------------
+2025-03-17 08:41:17,339   INFO  Loaded 10000 images for testing
+2025-03-17 08:41:17,339   INFO  Evaluating checkpoint: ./output/checkpoint_epoch_10.pth
